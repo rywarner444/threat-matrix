@@ -1,0 +1,26 @@
+body[data-world=packet]{background-image:url(../public/assets/scene/tide.webp)}
+body[data-world=build]{background-image:url(../public/assets/scene/prism.webp)}
+body[data-world=vault]{background-image:url(../public/assets/scene/drift.webp)}
+body[data-world=purge]{background-image:url(../public/assets/scene/beacon.webp)}
+body[data-world=build] .grid{background:radial-gradient(#693687,#170e32)}
+body[data-world=packet] .grid{background:radial-gradient(#0d6785,#031f38)}
+body[data-world=purge] .grid{background:radial-gradient(#924027,#2a1420)}
+.grid>div.void{visibility:hidden}
+.packet{background-image:url(../public/assets/scene/packet.webp)}
+.vault-tile{background-image:url(../public/assets/scene/blocker.webp)}
+.cracked .vault-tile{filter:brightness(.74) saturate(.25)}
+.cracked:after{content:"";position:absolute;inset:0;background:#ffd594;clip-path:polygon(56% 2%,42% 37%,65% 32%,43% 64%,60% 60%,32% 99%,46% 68%,32% 72%,51% 39%,32% 45%);pointer-events:none}
+.grid>div.port{background:linear-gradient(#063855,#036483);box-shadow:inset 0 -4px #74ffff,inset 0 -10px 14px #08ebff80}
+.port:after{content:'';position:absolute;inset:82% 30% 0;clip-path:polygon(0 0,50% 42%,100% 0,100% 58%,50% 100%,0 58%);background:#edffff;pointer-events:none}
+.grid>div.infected{background:radial-gradient(#392141,#ac123b);box-shadow:inset 0 0 0 2px #ff697a}
+.infected.double:after{content:'';position:absolute;inset:7%;border:2px dashed #ffb3ae;border-radius:12%;pointer-events:none}
+.infected .piece{inset:10%}
+body[data-world=purge] .lights{flex-wrap:wrap;width:2.6em;margin:auto}
+body[data-world=purge] .lights i{width:.3em}
+#mapAudio,#vault em{position:absolute;right:3%;top:3%;padding:12px 18px;border-radius:22px;background:#0b2445ea;border:2px solid #91e5fa;color:white;font:bold 15px 'Segoe UI',sans-serif;box-shadow:0 4px 10px #062b4390}
+#vault em{inset:79% auto auto 50%;translate:-50%;font-size:17px;white-space:nowrap}
+#vault.opening em{display:none}
+#avatar{width:calc(var(--disc)*.86);translate:-128% -85%}
+@media(max-width:600px){#mapAudio{font-size:12px;padding:9px 12px}.solo #question{font-size:13px}}
+@media(max-aspect-ratio:6/5){body:not([data-world=harbor]) article p{font-size:clamp(11px,2.9vw,16px)}}
+@media(max-height:540px) and (orientation:landscape){#brief.solo{padding:8px}#brief.solo #question{margin:4px 0;font-size:13px}}

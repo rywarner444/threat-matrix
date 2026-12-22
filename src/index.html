@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THREAT//MATRIX • Harbor Campaign</title>
+<meta name="description" content="Take on five cyber defense match-three missions in your browser. Play with touch, mouse or keyboard.">
+<meta name="theme-color" content="#10203b">
+<link rel="icon" href="../public/assets/scene/pilot.webp">
+<link rel="stylesheet" href="game.css"><link rel="stylesheet" href="play.css">
+<link rel="stylesheet" href="campaign.css">
+<link rel="stylesheet" href="worlds.css">
+<div id="campaign">
+  <div class="brand">THREAT<span>//</span>MATRIX</div>
+  <div id="route" role="group" aria-label="Harbor campaign">
+    <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+      <path id="trail" d="M380 850 C380 740 640 805 640 690 S355 655 355 530 S650 510 650 375 S535 330 535 205"/>
+      <use href="#trail" style="--rail:#56e2ff;--weight:16"/><use href="#trail" style="--rail:white;--weight:7" class="signal"/>
+    </svg>
+    <img id="avatar" src="../public/assets/scene/pilot.webp" alt="Your pilot">
+  </div>
+  <div id="brief" hidden>
+    <small id="location"></small>
+    <h2></h2>
+    <div id="question"></div>
+    <button id="learn">Play with tutorial</button>
+    <button id="start">Skip tutorial &amp; play</button>
+  </div>
+  <button id="mapAudio" hidden>Music on</button>
+  <button id="vault" aria-label="Open vault"><span></span><span></span><strong>THREAT<span>//</span>MATRIX</strong><em>Tap to open</em></button>
+</div>
+<main data-level="soc-01" inert>
+<header>THREAT<span>//</span>MATRIX</header>
+<section>
+  <article>
+    <div class="mission"><small>MISSION 01</small>First Response</div>
+    <div class="numbers">
+      <div class="moves"><small>Moves</small><span id="moves">18</span></div>
+      <div class="objective"><small>Relays</small><span id="fixed">0</span> <em>/ 6</em><div class="lights"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="score"><small>Score</small><span id="score">0</span></div>
+    </div>
+    <p>Swap neighbors to match 3 over orange corners.</p>
+  </article>
+  <footer>
+    <button id="isolate" title="Isolate one tile"><img alt="Endpoint Isolation" src="../public/assets/scene/isolate.webp"><b>2</b></button>
+    <button id="scan" title="Show a useful swap"><img alt="Threat Intelligence Scan" src="../public/assets/scene/scan.webp"><b>3</b></button>
+  </footer>
+  <div id="coach" hidden><div id="lesson" role="status"></div><button id="skip">Skip tutorial</button></div>
+</section>
+<div class="board"><div class="grid"></div></div>
+<button class="pause" aria-label="Pause and settings"><i></i><i></i></button>
+</main>
+
+<div role="status" id="message"></div>
+<dialog>
+  <small>MISSION 01 &nbsp; // &nbsp; FIRST RESPONSE</small>
+  <div id="medal" hidden></div>
+  <h1>Paused</h1>
+  <div id="summary"></div>
+  <div id="settings">
+    <p>Swap adjacent pieces to line up three or more. Clear each orange frame to restore its relay.</p>
+    <details><summary>Specials &amp; boosters</summary>
+      Match four for a line blast, a T or L for a nearby burst, or five for an AI agent. Swap an agent with any color to clear it. Pair two specials for SOAR. The small corner token shows a special’s matching type.<br><br>
+      Magnet removes a tile without spending a move. Scan suggests a swap. Tap the magnet again to cancel.<br><br>
+      Use arrow keys and Enter to pick neighbors. Escape cancels or pauses.
+    </details>
+    <label>Music · <span id="track"></span><input id="music" type="checkbox" checked></label>
+    <label>Music volume <input type="range" id="musicVolume" min="0" max="100" value="32"></label>
+    <label>Sound effects <input type="range" id="volume" min="0" max="100" value="55"></label>
+    <label>Mute all <input id="mute" type="checkbox"></label>
+    <label>Reduced motion <input type="checkbox" id="reduce"></label>
+    <label>Automatic hints <input type="checkbox" id="hints" checked></label>
+  </div>
+  <button id="resume">Resume</button>
+  <button id="retry">Retry</button>
+  <button id="fresh">New board</button>
+  <button id="map">Campaign map</button>
+</dialog>
+<script src="rules.js"></script>
+<script src="score.js"></script>
+<script src="themes.js"></script>
+<script src="music.js"></script>
+<script src="campaign.js"></script>
+<script src="play.js"></script>
+

@@ -1,0 +1,102 @@
+{
+  "status": "Phase 2A review",
+  "method": "OpenAI image generation, transparent raster. See primary/recipe.json and scripts/primary.cjs.",
+  "rights": "Original generated project artwork. No external sprites. Distribution terms pending release review.",
+  "masterSize": 512,
+  "runtimeSize": 192,
+  "atlas": "public/assets/atlases/primary.webp",
+  "bytes": 194544,
+  "atlasSHA256": "774812279f5992c40f35428ba9bb125aba6d83637e652938d616a839fa2930b5",
+  "assets": [
+    {
+      "id": "firewall",
+      "source": "assets-source/primary/firewall.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "19319f1551cb9733bd76ea37714f371c569ad6432e349f431686a4b273683056",
+      "master": "assets-source/masters/firewall.png",
+      "masterSHA256": "59e27bfa924f4381cd8bd8c3c0c4080723c01d12082f795d20ee022f82a840c9",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "malware",
+      "source": "assets-source/primary/malware.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "bbd7c3eb988595b42a4e8596ae67d878ab84f1e5094aa3ce8745114ad0300a47",
+      "master": "assets-source/masters/malware.png",
+      "masterSHA256": "9f85b7b81178063bf1eb376b506b1c83a9033f44cbed6ca3473ba9057fb1ead1",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "automation",
+      "source": "assets-source/primary/automation.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "421d145272bb0dfbb799fe0878501fdccf6da057529cc9935261fbcb05704c34",
+      "master": "assets-source/masters/automation.png",
+      "masterSHA256": "6f39a7695fdb57dd4dcbb7f74c9718d4c09a67a8dcedaef1f902cf3c4f22c3b5",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "encryption",
+      "source": "assets-source/primary/encryption.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "8f39ea5f17dac905127d249170fbf95890913ed1716095ced8e15bc19f7a6dfb",
+      "master": "assets-source/masters/encryption.png",
+      "masterSHA256": "7d623ad675eeecfec7cf61b5e91a355ccb925302d8d43665c777c3b544fa355b",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "intel",
+      "source": "assets-source/primary/intel.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sourceSHA256": "2bc57967d5f720321c5049d25fedfc7f89762eb4b61ae44fa21f83b0d4f5868e",
+      "master": "assets-source/masters/intel.png",
+      "masterSHA256": "8c8247f9470d05385da86836a02dfca0d9f1618a36d10e1f607a9852372313cd",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "ai",
+      "source": "assets-source/primary/ai.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "41733cc34aa926090c22e7f5a59cf70923c2ce5e30dfe4d446e14e92764c816e",
+      "master": "assets-source/masters/ai.png",
+      "masterSHA256": "427b4db3044813615815be52f19020b08082c4a84fb3c1a7f45e41f227b4a142",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

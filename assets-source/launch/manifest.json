@@ -1,0 +1,40 @@
+{
+  "method": "OpenAI image generation, see prompts.json and scripts/launch.cjs",
+  "rights": "Original generated project artwork. Release review pending.",
+  "status": "Campaign playtest",
+  "images": [
+    {
+      "source": "assets-source/launch/bay.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/bay.webp",
+      "width": 1672,
+      "height": 941,
+      "size": 625272
+    },
+    {
+      "source": "assets-source/launch/vault.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/vault.webp",
+      "width": 1672,
+      "height": 941,
+      "size": 233426
+    },
+    {
+      "source": "assets-source/launch/node.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "runtime": "public/assets/scene/node.webp",
+      "width": 320,
+      "height": 213,
+      "size": 22480
+    }
+  ]
+}

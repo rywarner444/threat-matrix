@@ -1,0 +1,73 @@
+{
+  "source": "Original OpenAI image generation, see prompts.json",
+  "rights": "Project art pending release review",
+  "status": "Campaign playtest",
+  "assets": [
+    {
+      "source": "assets-source/worlds/pilot.png",
+      "original": [
+        1254,
+        1254
+      ],
+      "runtime": "public/assets/scene/pilot.webp",
+      "width": 224,
+      "height": 224,
+      "size": 16380
+    },
+    {
+      "source": "assets-source/worlds/packet.png",
+      "original": [
+        1254,
+        1254
+      ],
+      "runtime": "public/assets/scene/packet.webp",
+      "width": 224,
+      "height": 224,
+      "size": 15346
+    },
+    {
+      "source": "assets-source/worlds/tide.png",
+      "original": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/tide.webp",
+      "width": 1672,
+      "height": 941,
+      "size": 455548
+    },
+    {
+      "source": "assets-source/worlds/prism.png",
+      "original": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/prism.webp",
+      "width": 1672,
+      "height": 941,
+      "size": 428974
+    },
+    {
+      "source": "assets-source/worlds/drift.png",
+      "original": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/drift.webp",
+      "width": 1672,
+      "height": 941,
+      "size": 464660
+    },
+    {
+      "source": "assets-source/worlds/beacon.png",
+      "original": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/beacon.webp",
+      "width": 1672,
+      "height": 941,
+      "size": 505022
+    }
+  ]
+}

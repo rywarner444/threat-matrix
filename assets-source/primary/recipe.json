@@ -1,0 +1,47 @@
+{
+  "prompt": "Generate ONE transparent PNG square game sprite for THREAT MATRIX. Ultra premium polished stylized 3D match-three mobile game collectible, tactile and chunky like a luxury toy, stunning vibrant candy-like saturation, glossy hard-surface sci-fi industrial design with exaggerated broad curved bevels, very strong dimensional depth, beautiful raytraced reflections and subtle contact occlusion in seams, pristine high fidelity art. Strong white softbox specular upper left, cool narrow rim at right, rich deep colored shadows. Almost straight front orthographic view, showing very slight thickness at bottom edge, centered upright and symmetrical placement, no rotation. Strong simple silhouette readable at 36 pixels. Dominant color covers 85 percent. Object fills 86 percent of square at largest dimension with clear padding. Isolated floating cutout on fully transparent background. No ground shadow, no effects outside silhouette, no particles, no pedestals, no lettering, no text, no background tile, no extra items, no outline. Subject: ",
+  "pieces": [
+    {
+      "id": "firewall",
+      "name": "Firewall",
+      "subject": "A stout broad cobalt sapphire BLUE futuristic FIREWALL shield. Classic bold tapered outline, two sculpted high shoulders and a single pointed bottom. Layered cobalt blue armor fins embrace a luminous cut blue sapphire gem in the shape of a smaller shield, electric blue energy under glass. Polished narrow silver chamfered rim. No heraldry.",
+      "extent": 432,
+      "dy": 10
+    },
+    {
+      "id": "malware",
+      "name": "Malware",
+      "subject": "A single tight cluster of three fused asymmetrical jagged RUBY RED corrupted data crystal spikes. One big tall slightly leaning red crystal and two smaller side blades, bold split silhouette, taper to a unified low angular base. Shattered garnet facets with a brilliant scarlet hot crack of glowing red energy zigzagging across the center. A few tiny square digital corruption cutouts along one edge ONLY. All red, no frame.",
+      "extent": 464,
+      "dy": -12
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "subject": "A chunky brilliant AMBER GOLD mechanical gear reactor. Clear circular cogwheel silhouette with EIGHT wide projecting thick golden teeth with distinct gaps. Beautiful precision machined gold rim, recessed warm dark bronze annular seams, three curved gold inner rotor blades surrounding a hot glowing yellow amber spherical glass core. All golds and honey orange.",
+      "extent": 434,
+      "dy": 0
+    },
+    {
+      "id": "encryption",
+      "name": "Encryption",
+      "subject": "A stout brilliant EMERALD GREEN futuristic padlock with a thick polished silver metal upside down U shackle with clear open negative space. Bright saturated green rounded beveled rectangular emerald glass body with chamfered polished green metal corner reinforcements. Central simple dark keyhole inset edged in mint. No other emblems.",
+      "extent": 452,
+      "dy": -10
+    },
+    {
+      "id": "intel",
+      "name": "Threat Intelligence",
+      "subject": "A broad horizontal pointed almond shaped cybernetic scanning eye sensor in luminous vivid AMETHYST PURPLE. Sculptural metallic purple upper and lower eyelid armor blades sweep to tapered pointed outer corners, centered around a large purple glass lens with concentric violet rings and a deep dark circular pupil, brilliant lavender reflections. Bold unmistakable eye-shaped silhouette. Fully mechanical, no organic features.",
+      "extent": 484,
+      "dy": 0
+    },
+    {
+      "id": "ai",
+      "name": "Artificial Intelligence",
+      "subject": "A square upright electric CYAN AI processor chip, square silhouette with chamfered corners and THREE stubby thick polished silver connector pins clearly extending from EACH side, separated by open gaps. Vivid luminous turquoise aqua cyan crystal square energy core inset in layered metallic teal die with bright intricate short symmetric glowing fine circuit paths. No letters.",
+      "extent": 406,
+      "dy": 0
+    }
+  ]
+}

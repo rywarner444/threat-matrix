@@ -1,0 +1,207 @@
+{
+  "status": "Phase 2B review",
+  "method": "OpenAI image generation and scripts/scene-assets.cjs",
+  "rights": "Original generated project assets. Distribution review pending.",
+  "assets": [
+    {
+      "id": "harbor",
+      "source": "assets-source/scene/harbor.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "master": "assets-source/scene/harbor.png",
+      "masterSize": [
+        1672,
+        941
+      ],
+      "runtime": "public/assets/scene/harbor.webp",
+      "runtimeSize": [
+        1672,
+        941
+      ],
+      "bytes": 437360,
+      "sha256": "4f44addcdba5b5d0e66dc8bc8ef3ca409cab8bb700ee125391ea919814f674f9"
+    },
+    {
+      "id": "frame",
+      "source": "assets-source/scene/frame.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/frame.png",
+      "masterSize": [
+        1024,
+        1024
+      ],
+      "runtime": "public/assets/scene/frame.webp",
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 84390,
+      "sha256": "9507ac4062a2ff6656a16440898ef1b5176ee855a88bd9c7bdf043edfd0f4709"
+    },
+    {
+      "id": "playbook",
+      "source": "assets-source/scene/playbook.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "master": "assets-source/masters/playbook.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/playbook.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 18972,
+      "sha256": "45fd8f7c68041317f8120176430443bdc81c6c57f7709e6a76b704640ff4f9f7"
+    },
+    {
+      "id": "response",
+      "source": "assets-source/scene/response.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/response.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/response.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 44774,
+      "sha256": "22956d88f129f1f2b5cf058cfc0e276d4b97a6d723d4ecf29aab78db61715164"
+    },
+    {
+      "id": "agent",
+      "source": "assets-source/scene/agent.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/agent.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/agent.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 37188,
+      "sha256": "3b45c9b8f8ad6a3cd4e51195ba33e3b2ee88b6c23c5d2d416c687eb4a77b78c9"
+    },
+    {
+      "id": "soar",
+      "source": "assets-source/scene/soar.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/soar.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/soar.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 28584,
+      "sha256": "d7c5635c986115909ef9a5e2d474e3b31b365c433ac728d149ec3ea8e979821d"
+    },
+    {
+      "id": "zero",
+      "source": "assets-source/scene/zero.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/zero.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/zero.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 28304,
+      "sha256": "11fcb4488f65486ca8f5391a0171ecfcda78c48a94309ac5d6d09472bcafd964"
+    },
+    {
+      "id": "blocker",
+      "source": "assets-source/scene/blocker.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/blocker.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/blocker.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 43842,
+      "sha256": "51581012c515e16459f3a3193a410ca5c5473ef865ed4adfe432adabd262990c"
+    },
+    {
+      "id": "isolate",
+      "source": "assets-source/scene/isolate.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/isolate.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/isolate.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 34048,
+      "sha256": "638c1480ca779e443a6a45132818613d362e50207e94ca0b952845d015f92a74"
+    },
+    {
+      "id": "scan",
+      "source": "assets-source/scene/scan.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "master": "assets-source/masters/scan.png",
+      "masterSize": [
+        512,
+        512
+      ],
+      "runtime": "public/assets/scene/scan.webp",
+      "runtimeSize": [
+        192,
+        192
+      ],
+      "bytes": 32596,
+      "sha256": "73fbc1c432bf67928a3c4465d6e6e4536c1f0ebbdc4c7f49d5927edbd2a6c6d2"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+button{font:inherit;color:inherit;cursor:pointer;padding:0;touch-action:manipulation}
+button:focus-visible,summary:focus-visible{outline:3px solid #ffda65;outline-offset:2px}
+body{overflow:hidden;user-select:none;overscroll-behavior:none}
+body:before{content:'';position:fixed;inset:0;background:#051934;opacity:calc(.21 - var(--power,0)*.21);transition:opacity .6s;pointer-events:none}
+#medal{height:min(15vh,124px);margin:14px auto;background:center/contain no-repeat;filter:drop-shadow(0 0 16px #38aaff66)}
+#medal.win{background-image:url(../public/assets/scene/soar.webp)}
+#medal.loss{background-image:url(../public/assets/scene/agent.webp)}
+main{--primary:url(../public/assets/atlases/primary.webp);--agent:url(../public/assets/scene/agent.webp)}
+.board:after{pointer-events:none}
+.board{filter:none}
+.grid{overflow:hidden;touch-action:none;box-shadow:0 1em 4em #06122f}
+.tile{position:absolute;inset:0;background:none;border:0;border-radius:15%;-webkit-tap-highlight-color:transparent}
+.tile:focus-visible,.tile.selected{outline:solid max(2px,.42em) white;outline-offset:-.4em;box-shadow:inset 0 0 2em #34edff;z-index:2}
+.selected .piece{scale:1.1}
+.piece{pointer-events:none;background-image:var(--primary);background-size:312.5% 208.333333%}
+.piece.special{background-size:contain}
+.row,.column{background-image:url(../public/assets/scene/playbook.webp)}
+.column{rotate:90deg}
+.area{background-image:url(../public/assets/scene/response.webp)}
+.agent{background-image:var(--agent)}
+.piece .piece{width:44%;height:44%;inset:auto -1% -2% auto;background-color:#051739;border-radius:50%;box-shadow:0 0 0 1px #d2efff}
+.column .piece{rotate:-90deg;inset:-2% -1% auto auto}
+.damaged:after,.repaired:after{pointer-events:none}
+.grid>div.damaged{background:radial-gradient(#163258,#5c3429)}
+.grid>div.repaired{background:radial-gradient(#153858,#125361)}
+.tile.hint{box-shadow:inset 0 0 0 2px white,inset 0 0 2em #00e1ff;animation:pulse .72s infinite alternate}
+@keyframes pulse{to{background:#32fee75c}}
+#isolate.active{box-shadow:0 0 2em gold;outline:solid 3px gold}
+footer button:disabled{filter:grayscale(1);opacity:.7;cursor:default}
+#message{pointer-events:none;position:fixed;top:50%;left:50%;translate:-50% -50%;font:bold clamp(14px,2.4vmin,28px) "Segoe UI",sans-serif;background:linear-gradient(#203e65,#081b37);border:2px solid #90f8ff;box-shadow:0 4px 18px #010d27a8;border-radius:1.5em;color:white;padding:.52em 1em;white-space:nowrap;z-index:5}
+#message:empty{display:none}
+.spark,.beam{position:absolute;pointer-events:none;z-index:4;left:50%;top:50%;border-radius:30%;background:#fff;box-shadow:0 0 .8em .32em #55f6ff;width:7%;height:7%}
+.beam{height:9%;width:1500%;translate:-50% -50%}
+dialog{color:white;background:linear-gradient(155deg,#285981,#081831 58%,#103053);border:4px ridge #aecce6;border-radius:26px;padding:24px;width:min(94vw,415px);max-height:94dvh;box-shadow:0 15px 60px #021027;text-align:center;font-size:16px}
+dialog::backdrop{background:#02102bc7;backdrop-filter:blur(4px)}
+dialog h1{margin:.38em 0;color:#ffdb76}
+dialog small{font-size:12px;color:#6dffff}
+dialog p,details,#summary{font-size:15px;line-height:1.45;margin:12px 0}
+details{text-align:left;font-weight:500}
+summary{cursor:pointer;color:#7ffaff;font-weight:700}
+dialog label{display:flex;align-items:center;justify-content:space-between;min-height:36px}
+dialog input{accent-color:#48e6df;height:21px;min-width:21px}
+#track{color:#83f4ff;margin:0 auto 0 .4em;font-size:.9em}
+dialog input[type=range]{width:42%}
+@media(max-height:650px){dialog{padding:12px 18px}dialog label{min-height:31px}dialog p,details{font-size:14px;margin:8px 0}}
+dialog button{background:linear-gradient(#365b8b,#112f54);border:1px solid #89aed4;border-radius:16px;padding:12px 14px;margin:6px 1%;width:46%;font-size:15px}
+dialog button:first-of-type,dialog.finished #retry{width:96%;background:linear-gradient(#ffeb91,#ffab2f);border:2px solid #fff3bc;color:#352108;box-shadow:0 3px #b25813}
+dialog.finished #fresh{width:96%}
+.reduce *{animation:none!important}
+@media(max-aspect-ratio:6/5){main{--size:min(99vw,56dvh)}footer button{min-width:44px}article p{font-size:clamp(11px,3vw,16px)}}
+@media(min-aspect-ratio:6/5) and (max-height:540px){article p{font-size:2.9em}}
+@media(min-aspect-ratio:6/5) and (max-aspect-ratio:3/2) and (max-height:540px){section{width:26em}.mission{font-size:3em}main small{font-size:2.2em}header{font-size:3em}}
+
